@@ -43,7 +43,7 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/repochatter.git
+   git clone https://github.com/HoussemSouari/repochatter.git
    cd repochatter
    ```
 
